@@ -1,0 +1,53 @@
+
+#!/bin/bash
+
+# This code will convert the geotiff data with pixel information (defined in x and y) to netcdf with coordinate system (defined in lat lon)
+# This code will use GDAL tool. See this website for details https://nsidc.org/data/user-resources/help-center/how-do-i-convert-geotiff-netcdf-file
+
+# 06/01/2026. This code will convert the tiff data for two dates (10/28/2024 and 11/05/2026) before the dust event happend in Nov 11, 2024. 
+
+
+
+
+#!/bin/bash
+
+startyr=2024
+endyr=2024
+
+# basedir="/home/mkibria/research_folder/All_data/satellite/LandSat8/landsat8_NDVI_30m/NDVI_LandSat8_monthly_30m_Central_CA"
+basedir="/home/mkibria/research_folder/codes/Shu_Hua_project/data"
+
+gdalwarp_exe="/usr/bin/gdalwarp"  ##"/usr/bin/gdalwarp" ##"/miniconda3/envs/spyder_python/bin/gdalwarp" 
+
+yyyy=$startyr
+while [ $yyyy -le $endyr ]; do
+  # Loop over each month (01 to 12) 
+  for month in {10..12}; do
+    # Search for files matching the pattern for the current year and month 
+    for infile in ${basedir}/NDVI_30m_Central_CA_${yyyy}_${month}_01_16days_online_method.tif; do
+      # Check if the file exists
+      if [ -f "$infile" ]; then
+        # Extract the day from the file name
+        day=$(echo "$infile" | sed -n 's/.*NDVI_30m_Central_CA_'"$yyyy"'_'"$month"'_01_16days_online_method.tif/\1/p')
+        
+        # Define the output file path
+        outfile="${basedir}/NDVI_30m_Central_CA_${yyyy}_${month}_01_16days_online_method.nc"
+        
+        echo "Input file: ${infile}"
+        echo "Output file: ${outfile}"
+        echo "Working on ${yyyy}-${month}-${day}... output: ${outfile}"
+
+        # Adding compression (level 9 for max compression) and converting TIFF to NetCDF
+        ${gdalwarp_exe} -t_srs "+proj=longlat" -of netCDF -co FORMAT=NC4C -co "COMPRESS=DEFLATE" -co "ZLEVEL=9" "${infile}" "${outfile}"
+      else
+        echo "File for ${yyyy}-${month} not found!"
+      fi
+    done
+
+  done
+  (( yyyy++ ))
+done
+
+exit
+
+

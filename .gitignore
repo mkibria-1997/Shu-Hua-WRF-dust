@@ -1,0 +1,18 @@
+# Only code goes to GitHub. Data and figures stay in Box.
+# Ignore everything...
+*
+# ...but look inside folders
+!*/
+# ...and keep these
+!.gitignore
+!*.py
+!*.sh
+!*.ipynb
+!*.md
+!convert_geotiff2nc_30m_monthly_NDVI_landsat8_Central_CA_01June2026
+
+# Never these
+data/
+figures/
+__pycache__/
+.DS_Store
