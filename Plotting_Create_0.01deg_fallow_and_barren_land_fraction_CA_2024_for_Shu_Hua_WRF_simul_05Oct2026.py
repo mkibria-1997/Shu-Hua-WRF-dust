@@ -18,7 +18,7 @@ import matplotlib.pyplot as plt
 
 
 # ── Settings ──────────────────────────────────────────────────────────────────
-DATA_FILE = '/home/mkibria/research_folder/codes/Shu_Hua_project/data/fallow_and_barren_land_fraction_0.01deg_central_CA_2024.nc'
+DATA_FILE = '/home/mkibria/research_folder/Shu_Hua_project/data/fallow_and_barren_land_fraction_0.01deg_central_CA_2024.nc'
 LEVELS    = np.arange(0, 1.01, 0.1)
 
 plt.rcParams['font.size'] = 16
@@ -57,13 +57,13 @@ def plot_fraction(da, name):
 
 # ── Fallow land fraction ──────────────────────────────────────────────────────
 fig = plot_fraction(ds['fallow_fraction'], 'Fallow')
-plt.savefig('/home/mkibria/research_folder/codes/Shu_Hua_project/figures/fallow_land_fraction_0.01deg_central_CA_2024.png', bbox_inches='tight')
+plt.savefig('/home/mkibria/research_folder/Shu_Hua_project/figures/fallow_land_fraction_0.01deg_central_CA_2024.png', bbox_inches='tight')
 plt.show()
 plt.close()
 
 # ── Barren land fraction ──────────────────────────────────────────────────────
 fig = plot_fraction(ds['barren_fraction'], 'Barren')
-plt.savefig('/home/mkibria/research_folder/codes/Shu_Hua_project/figures/barren_land_fraction_0.01deg_central_CA_2024.png', bbox_inches='tight')
+plt.savefig('/home/mkibria/research_folder/Shu_Hua_project/figures/barren_land_fraction_0.01deg_central_CA_2024.png', bbox_inches='tight')
 plt.show()
 plt.close()
 

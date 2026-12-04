@@ -53,7 +53,7 @@ california.boundary.plot(ax=ax)
 # Customize ticks and grid
 plt.xticks(fontsize=30)
 plt.yticks(fontsize=30)
-plt.savefig('/home/mkibria/research_folder/codes/Shu_Hua_project/figures/ndvi_30m_central_CA_2021_09_25_8days.png')
+plt.savefig('/home/mkibria/research_folder/Shu_Hua_project/figures/ndvi_30m_central_CA_2021_09_25_8days.png')
 
 
 
@@ -75,7 +75,7 @@ california.boundary.plot(ax=ax)
 # Customize ticks and grid
 plt.xticks(fontsize=30)
 plt.yticks(fontsize=30)
-plt.savefig('/home/mkibria/research_folder/codes/Shu_Hua_project/figures/ndvi_30m_central_CA_2021_10_03_8days.png')
+plt.savefig('/home/mkibria/research_folder/Shu_Hua_project/figures/ndvi_30m_central_CA_2021_10_03_8days.png')
 
 
 
@@ -112,7 +112,7 @@ california.boundary.plot(ax=ax)
 # Customize ticks and grid
 plt.xticks(fontsize=30)
 plt.yticks(fontsize=30)
-plt.savefig('/home/mkibria/research_folder/codes/Shu_Hua_project/figures/ndvi_30m_central_CA_2Days_avgerage.png')
+plt.savefig('/home/mkibria/research_folder/Shu_Hua_project/figures/ndvi_30m_central_CA_2Days_avgerage.png')
 
 
 
@@ -167,7 +167,7 @@ def plot_ndvi_class(dataarray, title, filename, california_boundary, levels):
 plot_ndvi_class(
     ndvi_mean_01,
     title='NDVI Class:< 0.1',
-    filename='/home/mkibria/research_folder/codes/Shu_Hua_project/figures/ndvi_30m_central_CA_2Days_avgerage_for_ndvi_LT_01.png',
+    filename='/home/mkibria/research_folder/Shu_Hua_project/figures/ndvi_30m_central_CA_2Days_avgerage_for_ndvi_LT_01.png',
  
     california_boundary=california
 )
@@ -175,7 +175,7 @@ plot_ndvi_class(
 plot_ndvi_class(
     ndvi_mean_01_02,
     title='NDVI Class: 0.1 – 0.2',
-    filename='/home/mkibria/research_folder/codes/Shu_Hua_project/figures/ndvi_30m_central_CA_2Days_avgerage_for_ndvi_01_02.png',
+    filename='/home/mkibria/research_folder/Shu_Hua_project/figures/ndvi_30m_central_CA_2Days_avgerage_for_ndvi_01_02.png',
   
     california_boundary=california
 )
@@ -185,7 +185,7 @@ plot_ndvi_class(
 plot_ndvi_class(
     ndvi_mean_02_04,
     title='NDVI Class: 0.2 – 0.4',
-    filename='/home/mkibria/research_folder/codes/Shu_Hua_project/figures/ndvi_30m_central_CA_2Days_avgerage_for_ndvi_02_04.png',
+    filename='/home/mkibria/research_folder/Shu_Hua_project/figures/ndvi_30m_central_CA_2Days_avgerage_for_ndvi_02_04.png',
     levels = np.arange(0.2, 0.425, 0.025),
     california_boundary=california
 )
@@ -195,7 +195,7 @@ plot_ndvi_class(
 plot_ndvi_class(
     ndvi_mean_04,
     title='NDVI Class: ≥ 0.4',
-    filename='/home/mkibria/research_folder/codes/Shu_Hua_project/figures/ndvi_30m_central_CA_2Days_avgerage_for_ndvi_GT_04.png',
+    filename='/home/mkibria/research_folder/Shu_Hua_project/figures/ndvi_30m_central_CA_2Days_avgerage_for_ndvi_GT_04.png',
     levels = np.arange(0.4, 0.85, 0.05),
     california_boundary=california
 )

@@ -17,8 +17,8 @@ import xarray as xr
 import geopandas as gpd
 import matplotlib.ticker as mticker
 
-basedir  = '/home/mkibria/research_folder/codes/Shu_Hua_project/data'
-basepath = '/home/mkibria/research_folder/codes/Shu_Hua_project/figures'
+basedir  = '/home/mkibria/research_folder/Shu_Hua_project/data'
+basepath = '/home/mkibria/research_folder/Shu_Hua_project/figures'
 california = gpd.read_file('/home/mkibria/California_shapefile/california.shp').to_crs("EPSG:4326")
 
 # ── Load full mean_ndvi (keep ndvi_class dimension) ───────────────────────────

@@ -19,8 +19,8 @@ import matplotlib.pyplot as plt
 import xarray as xr
 import geopandas as gpd
 
-basedir  = '/home/mkibria/research_folder/codes/Shu_Hua_project/data'
-basepath = '/home/mkibria/research_folder/codes/Shu_Hua_project/figures'
+basedir  = '/home/mkibria/research_folder/Shu_Hua_project/data'
+basepath = '/home/mkibria/research_folder/Shu_Hua_project/figures'
 california = gpd.read_file('/home/mkibria/California_shapefile/california.shp').to_crs("EPSG:4326")
 
 # ── Run settings ─────────────────────────────────────────────────────────────

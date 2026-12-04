@@ -21,7 +21,7 @@ import matplotlib.pyplot as plt
 
 
 # ── Settings ──────────────────────────────────────────────────────────────────
-DATA_FILE = '/home/mkibria/research_folder/codes/Shu_Hua_project/data/fallow_and_barren_land_fraction_0.01deg_central_CA_2024.nc'
+DATA_FILE = '/home/mkibria/research_folder/Shu_Hua_project/data/fallow_and_barren_land_fraction_0.01deg_central_CA_2024.nc'
 LEVELS    = np.arange(0, 1.01, 0.1)
 
 plt.rcParams['font.size'] = 16
@@ -59,7 +59,7 @@ ax.set_xlabel('Longitude (°)', fontsize=18)
 ax.set_ylabel('Latitude (°)', fontsize=18)
 ax.tick_params(labelsize=16)
 
-plt.savefig('/home/mkibria/research_folder/codes/Shu_Hua_project/figures/fallow_plus_barren_land_fraction_0.01deg_central_CA_2024.png', bbox_inches='tight')
+plt.savefig('/home/mkibria/research_folder/Shu_Hua_project/figures/fallow_plus_barren_land_fraction_0.01deg_central_CA_2024.png', bbox_inches='tight')
 plt.show()
 plt.close()
 

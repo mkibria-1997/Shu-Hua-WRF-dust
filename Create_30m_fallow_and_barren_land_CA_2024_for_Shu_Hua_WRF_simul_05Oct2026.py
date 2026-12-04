@@ -18,7 +18,7 @@ import xarray as xr
 
 
 # ── Paths / constants ─────────────────────────────────────────────────────────
-basedir       = '/home/mkibria/research_folder/codes/Shu_Hua_project/data'
+basedir       = '/home/mkibria/research_folder/Shu_Hua_project/data'
 CDL_FILE      = f'{basedir}/crop_data_30m_cdls_CA_2024.nc'   # CDL 2024 already clipped to CA
 OUT_FILE      = f'{basedir}/fallow_and_barren_land_30m_CA_2024.nc'
 
@@ -74,4 +74,4 @@ ds.to_netcdf(OUT_FILE, encoding=encoding)
 print(f'saved: {OUT_FILE}')
 
 
-#data = xr.open_dataset('/home/mkibria/research_folder/codes/Shu_Hua_project/data/fallow_and_barren_land_30m_CA_2024.nc')
+#data = xr.open_dataset('/home/mkibria/research_folder/Shu_Hua_project/data/fallow_and_barren_land_30m_CA_2024.nc')

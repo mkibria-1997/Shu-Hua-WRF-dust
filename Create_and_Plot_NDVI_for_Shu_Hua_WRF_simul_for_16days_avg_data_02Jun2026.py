@@ -33,11 +33,11 @@ DATES = [
      
 ]
 # ── Data loading ────────────────────────────────────────────────────────────
-#landband1 = xr.open_dataset('/home/mkibria/research_folder/codes/Shu_Hua_project/data/crop_data_30m_cdls_CA_2024.nc')
+#landband1 = xr.open_dataset('/home/mkibria/research_folder/Shu_Hua_project/data/crop_data_30m_cdls_CA_2024.nc')
 
-#ndvi_dat1 = xr.open_dataset('/home/mkibria/research_folder/codes/Shu_Hua_project/data/NDVI_30m_Central_CA_2024_10_01_16days_online_method.nc')
-ndvi_dat2 = xr.open_dataset('/home/mkibria/research_folder/codes/Shu_Hua_project/data/NDVI_30m_Central_CA_2024_10_17_16days_online_method.nc')
-ndvi_dat3 = xr.open_dataset('/home/mkibria/research_folder/codes/Shu_Hua_project/data/NDVI_30m_Central_CA_2024_11_02_16days_online_method.nc')
+#ndvi_dat1 = xr.open_dataset('/home/mkibria/research_folder/Shu_Hua_project/data/NDVI_30m_Central_CA_2024_10_01_16days_online_method.nc')
+ndvi_dat2 = xr.open_dataset('/home/mkibria/research_folder/Shu_Hua_project/data/NDVI_30m_Central_CA_2024_10_17_16days_online_method.nc')
+ndvi_dat3 = xr.open_dataset('/home/mkibria/research_folder/Shu_Hua_project/data/NDVI_30m_Central_CA_2024_11_02_16days_online_method.nc')
 
 # total number of days
 ndays = len(DATES)
@@ -58,7 +58,7 @@ ndvi_stack = xr.concat([
 ndvi_mean = ndvi_stack.mean(dim="time", skipna=True)
 
 # Save ndvi_mean to NetCDF with compression for three dates
-outfile = '/home/mkibria/research_folder/codes/Shu_Hua_project/data/ndvi_30m_central_CA_2Days_mean_2024_for_16day_avg_data.nc'
+outfile = '/home/mkibria/research_folder/Shu_Hua_project/data/ndvi_30m_central_CA_2Days_mean_2024_for_16day_avg_data.nc'
 
  
 ndvi_mean.to_dataset(name='NDVI').assign_attrs({
@@ -119,7 +119,7 @@ def plot_ndvi(dataarray, title, filename, california_boundary, levels=None):
 
 
 # ── Plot each date ───────────────────────────────────────────────────────────
-basepath = '/home/mkibria/research_folder/codes/Shu_Hua_project/figures'
+basepath = '/home/mkibria/research_folder/Shu_Hua_project/figures'
 
  
 plot_ndvi(ndvi_mean,

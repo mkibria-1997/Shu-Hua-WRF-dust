@@ -22,13 +22,13 @@ import time
 
 # Opening the CDL band1 data including all the lands. fallowed, non-fallowed and all the agricultural and 
 # non-agricultural lands in CA-2008-2022. includes all the bands [0-255].
-landband1 = xr.open_dataset('/home/mkibria/research_folder/codes/Shu_Hua_project/data/crop_data_30m_cdls_CA_2024.nc')       
+landband1 = xr.open_dataset('/home/mkibria/research_folder/Shu_Hua_project/data/crop_data_30m_cdls_CA_2024.nc')       
 
 
 # Opening the NDVI
-ndvi_dat1 = xr.open_dataset('/home/mkibria/research_folder/codes/Shu_Hua_project/data/NDVI_30m_Central_CA_2024_10_20_8days_online_method.nc')
-ndvi_dat2 = xr.open_dataset('/home/mkibria/research_folder/codes/Shu_Hua_project/data/NDVI_30m_Central_CA_2024_10_28_8days_online_method.nc')
-ndvi_dat3 = xr.open_dataset('/home/mkibria/research_folder/codes/Shu_Hua_project/data/NDVI_30m_Central_CA_2024_11_05_8days_online_method.nc')
+ndvi_dat1 = xr.open_dataset('/home/mkibria/research_folder/Shu_Hua_project/data/NDVI_30m_Central_CA_2024_10_20_8days_online_method.nc')
+ndvi_dat2 = xr.open_dataset('/home/mkibria/research_folder/Shu_Hua_project/data/NDVI_30m_Central_CA_2024_10_28_8days_online_method.nc')
+ndvi_dat3 = xr.open_dataset('/home/mkibria/research_folder/Shu_Hua_project/data/NDVI_30m_Central_CA_2024_11_05_8days_online_method.nc')
 
 # Read the shapefile data for Central valley
 california = gpd.read_file('/home/mkibria/California_shapefile/california.shp')

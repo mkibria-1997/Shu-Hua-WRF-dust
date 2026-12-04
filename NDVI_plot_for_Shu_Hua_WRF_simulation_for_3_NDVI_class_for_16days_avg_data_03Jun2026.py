@@ -14,7 +14,7 @@ import geopandas as gpd
 
 # ── Data loading ────────────────────────────────────────────────────────────
 ndvi_mean = xr.open_dataset(
-    '/home/mkibria/research_folder/codes/Shu_Hua_project/data/'
+    '/home/mkibria/research_folder/Shu_Hua_project/data/'
     'ndvi_30m_central_CA_2Days_mean_2024_for_16day_avg_data.nc')['NDVI']   # ← DataArray, not Dataset
 
 california = gpd.read_file('/home/mkibria/California_shapefile/california.shp').to_crs("EPSG:4326")
@@ -47,7 +47,7 @@ def plot_ndvi(dataarray, title, filename, california_boundary, levels=None,
     plt.close()
 
 # ── Paths ─────────────────────────────────────────────────────────────────────
-basepath = '/home/mkibria/research_folder/codes/Shu_Hua_project/figures'
+basepath = '/home/mkibria/research_folder/Shu_Hua_project/figures'
 
 # ── NDVI classes ──────────────────────────────────────────────────────────────
 ndvi_mean_lt02  = xr.where((ndvi_mean >= 0) & (ndvi_mean < 0.2),   ndvi_mean, np.nan)
