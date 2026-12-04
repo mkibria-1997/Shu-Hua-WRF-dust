@@ -20,7 +20,7 @@ import matplotlib.ticker as mticker
 all_files = ['8DW_3D']
 
 # ── Fixed paths ───────────────────────────────────────────────────────────────
-basepath   = '/home/mkibria/research_folder/codes/Shu_Hua_project/figures'
+basepath   = '/home/mkibria/research_folder/Shu_Hua_project/figures'
 california = gpd.read_file('/home/mkibria/California_shapefile/california.shp').to_crs("EPSG:4326")
 
 # class label -> (title fragment, filename fragment)
@@ -58,7 +58,7 @@ def plot_fraction(dataarray, title, filename, california_boundary, levels=None,
 
 # ── Loop over datasets ────────────────────────────────────────────────────────
 for FILE_LABEL in all_files:
-    FRACTION_FILE = f'/home/mkibria/research_folder/codes/Shu_Hua_project/data/ndvi_0.01deg_central_CA_{FILE_LABEL}_Fallow_and_Barren_ndvi_categories_2024.nc'
+    FRACTION_FILE = f'/home/mkibria/research_folder/Shu_Hua_project/data/ndvi_0.01deg_central_CA_{FILE_LABEL}_Fallow_and_Barren_ndvi_categories_2024.nc'
     ds = xr.open_dataset(FRACTION_FILE)
     frac = ds['mean_ndvi']          # dims: (ndvi_class, lat, lon)
     values = np.nanmax(frac)

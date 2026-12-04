@@ -15,7 +15,7 @@ startyr=2024
 endyr=2024
 
 # basedir="/home/mkibria/research_folder/All_data/satellite/LandSat8/landsat8_NDVI_30m/NDVI_LandSat8_monthly_30m_Central_CA"
-basedir="/home/mkibria/research_folder/codes/Shu_Hua_project/data"
+basedir="/home/mkibria/research_folder/Shu_Hua_project/data"
 
 gdalwarp_exe="/usr/bin/gdalwarp"  ##"/usr/bin/gdalwarp" ##"/miniconda3/envs/spyder_python/bin/gdalwarp" 
 

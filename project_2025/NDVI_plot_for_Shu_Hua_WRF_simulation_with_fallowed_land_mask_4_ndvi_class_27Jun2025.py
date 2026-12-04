@@ -110,7 +110,7 @@ california.boundary.plot(ax=ax)
 # Customize ticks and grid
 plt.xticks(fontsize=30)
 plt.yticks(fontsize=30)
-plt.savefig('/home/mkibria/research_folder/codes/Shu_Hua_project/figures/ndvi_30m_central_CA_2Days_avgerage_in_fallowed_locations.png')
+plt.savefig('/home/mkibria/research_folder/Shu_Hua_project/figures/ndvi_30m_central_CA_2Days_avgerage_in_fallowed_locations.png')
 
 
 
@@ -152,7 +152,7 @@ def save_netcdf(data, file_name):
     
     # Save with compression
     data.to_netcdf(
-        f"/home/mkibria/research_folder/codes/Shu_Hua_project/data/October2021ndvi/{file_name}",
+        f"/home/mkibria/research_folder/Shu_Hua_project/data/October2021ndvi/{file_name}",
         encoding=encoding
     )
 
@@ -168,7 +168,7 @@ def save_netcdf(data, file_name):
 
 
 
-dataf = xr.open_dataset('/home/mkibria/research_folder/codes/Shu_Hua_project/data/October2021ndvi/ndvi_30m_central_CA_2Days_avg_in_fallowed_locations.nc')
+dataf = xr.open_dataset('/home/mkibria/research_folder/Shu_Hua_project/data/October2021ndvi/ndvi_30m_central_CA_2Days_avg_in_fallowed_locations.nc')
 
 
  
@@ -206,7 +206,7 @@ california.boundary.plot(ax=ax)
 # Customize ticks and grid
 plt.xticks(fontsize=30)
 plt.yticks(fontsize=30)
-plt.savefig('/home/mkibria/research_folder/codes/Shu_Hua_project/figures/Yemi_Fallow_ndvi_average_2021.png')
+plt.savefig('/home/mkibria/research_folder/Shu_Hua_project/figures/Yemi_Fallow_ndvi_average_2021.png')
 
 
 
@@ -247,14 +247,14 @@ def plot_ndvi_class(dataarray, title, filename, california_boundary, levels):
 plot_ndvi_class(
     ndvi_mean_01,
     title='(Fallow) NDVI Class:< 0.1 ',
-    filename='/home/mkibria/research_folder/codes/Shu_Hua_project/figures/ndvi_30m_central_CA_2Days_avgerage_for_ndvi_LT_01_in_fallowed_locations.png',
+    filename='/home/mkibria/research_folder/Shu_Hua_project/figures/ndvi_30m_central_CA_2Days_avgerage_for_ndvi_LT_01_in_fallowed_locations.png',
     california_boundary=california
 )
 
 plot_ndvi_class(
     ndvi_mean_01_02,
     title='(Fallow) NDVI Class: 0.1 – 0.2',
-    filename='/home/mkibria/research_folder/codes/Shu_Hua_project/figures/ndvi_30m_central_CA_2Days_avgerage_for_ndvi_01_02_in_fallowed_locations.png',
+    filename='/home/mkibria/research_folder/Shu_Hua_project/figures/ndvi_30m_central_CA_2Days_avgerage_for_ndvi_01_02_in_fallowed_locations.png',
     california_boundary=california
 )
 
@@ -265,7 +265,7 @@ plot_ndvi_class(
 plot_ndvi_class(
     ndvi_mean_lt02,
     title='(Fallow) NDVI Class:< 0.2 ',
-    filename='/home/mkibria/research_folder/codes/Shu_Hua_project/figures/ndvi_30m_central_CA_2Days_avgerage_for_ndvi_LT_02_in_fallowed_locations.png',
+    filename='/home/mkibria/research_folder/Shu_Hua_project/figures/ndvi_30m_central_CA_2Days_avgerage_for_ndvi_LT_02_in_fallowed_locations.png',
     levels = np.arange(-0.1, 0.2, 0.05),
     california_boundary=california
 )
@@ -273,7 +273,7 @@ plot_ndvi_class(
 plot_ndvi_class(
     ndvi_mean_02_04,
     title='(Fallow) NDVI Class: 0.2 – 0.4',
-    filename='/home/mkibria/research_folder/codes/Shu_Hua_project/figures/ndvi_30m_central_CA_2Days_avgerage_for_ndvi_02_04_in_fallowed_locations.png',
+    filename='/home/mkibria/research_folder/Shu_Hua_project/figures/ndvi_30m_central_CA_2Days_avgerage_for_ndvi_02_04_in_fallowed_locations.png',
     levels = np.arange(0.2, 0.425, 0.025),
     california_boundary=california)
 
@@ -281,7 +281,7 @@ plot_ndvi_class(
 plot_ndvi_class(
     ndvi_mean_04,
     title='(Fallow) NDVI Class: ≥ 0.4',
-    filename='/home/mkibria/research_folder/codes/Shu_Hua_project/figures/ndvi_30m_central_CA_2Days_avgerage_for_ndvi_GT_04_in_fallowed_locations.png',
+    filename='/home/mkibria/research_folder/Shu_Hua_project/figures/ndvi_30m_central_CA_2Days_avgerage_for_ndvi_GT_04_in_fallowed_locations.png',
     levels = np.arange(0.4, 0.85, 0.05),
     california_boundary=california)
 
@@ -298,7 +298,7 @@ plot_ndvi_class(
 plot_ndvi_class(
     ndvi_y_lt02,
     title='(Fallow) NDVI Class:< 0.2 (Yemi data) ',
-    filename='/home/mkibria/research_folder/codes/Shu_Hua_project/figures/Yemi_Fallow_ndvi_average_2021_for_ndvi_LT_02_in_fallowed_locations.png',
+    filename='/home/mkibria/research_folder/Shu_Hua_project/figures/Yemi_Fallow_ndvi_average_2021_for_ndvi_LT_02_in_fallowed_locations.png',
     levels = np.arange(-0.1, 0.2, 0.05),
     california_boundary=california
 )
@@ -306,7 +306,7 @@ plot_ndvi_class(
 plot_ndvi_class(
     ndvi_y_02_04,
     title='(Fallow) NDVI Class: 0.2 – 0.4 (Yemi data) ',
-    filename='/home/mkibria/research_folder/codes/Shu_Hua_project/figures/Yemi_Fallow_ndvi_average_2021_for_ndvi_02_04_in_fallowed_locations.png',
+    filename='/home/mkibria/research_folder/Shu_Hua_project/figures/Yemi_Fallow_ndvi_average_2021_for_ndvi_02_04_in_fallowed_locations.png',
     levels = np.arange(0.2, 0.425, 0.025),
     california_boundary=california
 )
@@ -314,7 +314,7 @@ plot_ndvi_class(
 plot_ndvi_class(
     ndvi_y_04,
     title='(Fallow) NDVI Class: ≥ 0.4 (Yemi data) ',
-    filename='/home/mkibria/research_folder/codes/Shu_Hua_project/figures/Yemi_Fallow_ndvi_average_2021_for_ndvi_GT_04_in_fallowed_locations.png',
+    filename='/home/mkibria/research_folder/Shu_Hua_project/figures/Yemi_Fallow_ndvi_average_2021_for_ndvi_GT_04_in_fallowed_locations.png',
     levels = np.arange(0.4, 0.85, 0.05),
     california_boundary=california
 )
@@ -373,14 +373,14 @@ def plot_ndvi_class2(dataarray, title, filename, california_boundary):
 plot_ndvi_class2(
     ndvi_diff_lt02,
     title='(Fallow) NDVI Class:< 0.2 (difference) ',
-    filename='/home/mkibria/research_folder/codes/Shu_Hua_project/figures/difference_Fallow_ndvi_average_2021_for_ndvi_LT_02_in_fallowed_locations.png',
+    filename='/home/mkibria/research_folder/Shu_Hua_project/figures/difference_Fallow_ndvi_average_2021_for_ndvi_LT_02_in_fallowed_locations.png',
     california_boundary=california
 )
 
 plot_ndvi_class2(
     ndvi_diff_02_04,
     title='(Fallow) NDVI Class: 0.2 – 0.4 (difference) ',
-    filename='/home/mkibria/research_folder/codes/Shu_Hua_project/figures/difference_Fallow_ndvi_average_2021_for_ndvi_02_04_in_fallowed_locations.png',
+    filename='/home/mkibria/research_folder/Shu_Hua_project/figures/difference_Fallow_ndvi_average_2021_for_ndvi_02_04_in_fallowed_locations.png',
      
     california_boundary=california
 )
@@ -388,7 +388,7 @@ plot_ndvi_class2(
 plot_ndvi_class2(
     ndvi_diff_gt04,
     title='(Fallow) NDVI Class: ≥ 0.4 (difference) ',
-    filename='/home/mkibria/research_folder/codes/Shu_Hua_project/figures/difference_Fallow_ndvi_average_2021_for_ndvi_GT_04_in_fallowed_locations.png',
+    filename='/home/mkibria/research_folder/Shu_Hua_project/figures/difference_Fallow_ndvi_average_2021_for_ndvi_GT_04_in_fallowed_locations.png',
     
     california_boundary=california
 )

@@ -27,7 +27,7 @@ import xarray as xr
 
 
 # ── Paths / constants ─────────────────────────────────────────────────────────
-basedir       = '/home/mkibria/research_folder/codes/Shu_Hua_project/data'
+basedir       = '/home/mkibria/research_folder/Shu_Hua_project/data'
 CDL_FILE      = f'{basedir}/crop_data_30m_cdls_CA_2024.nc'   # CDL 2024 already clipped to CA
 GRID_FILE     = f'{basedir}/ndvi_0.01deg_central_CA_8DW_3D_fallowed_ndvi_categories_2024.nc'  # WRF 0.01 deg grid
 OUT_FILE      = f'{basedir}/fallow_and_barren_land_fraction_0.01deg_central_CA_2024.nc'

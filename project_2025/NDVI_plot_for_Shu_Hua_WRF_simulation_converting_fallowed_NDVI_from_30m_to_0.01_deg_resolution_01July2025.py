@@ -162,7 +162,7 @@ def save_netcdf(ds, file_name):
 
     # Save
     ds.to_netcdf(
-        f"/home/mkibria/research_folder/codes/Shu_Hua_project/data/October2021ndvi/{file_name}",
+        f"/home/mkibria/research_folder/Shu_Hua_project/data/October2021ndvi/{file_name}",
         encoding=encoding
     )
 
@@ -172,13 +172,13 @@ def save_netcdf(ds, file_name):
 
 save_netcdf(fld_ndvi_ds,'ndvi_0.01_deg_central_CA_2Days_avg_in_fallowed_locations_V2.nc')
 
-data = xr.open_dataset('/home/mkibria/research_folder/codes/Shu_Hua_project/data/October2021ndvi/ndvi_0.01_deg_central_CA_2Days_avg_in_fallowed_locations_V2.nc')
+data = xr.open_dataset('/home/mkibria/research_folder/Shu_Hua_project/data/October2021ndvi/ndvi_0.01_deg_central_CA_2Days_avg_in_fallowed_locations_V2.nc')
 
 # Drop the variable
 data2 = data.drop_vars('fallow_ndvi_fraction')
 
 #  Save to NetCDF
-data2.to_netcdf('/home/mkibria/research_folder/codes/Shu_Hua_project/data/October2021ndvi/ndvi_0.01_deg_central_CA_2Days_avg_in_fallowed_locations_V3.nc')
+data2.to_netcdf('/home/mkibria/research_folder/Shu_Hua_project/data/October2021ndvi/ndvi_0.01_deg_central_CA_2Days_avg_in_fallowed_locations_V3.nc')
 
 fld_ndvi_da2 = data2.fallow_ndvi_mean 
 # for 3 classes suggested by Yemi (30 June 2025)
@@ -192,19 +192,19 @@ ndvi_mean2_04 = xr.where(0.4 <= fld_ndvi_da2, fld_ndvi_da2, np.nan)
 
              ################### now saving them in netcdf files    ##################
  
-#ndvi_mean2_lt02.to_netcdf('/home/mkibria/research_folder/codes/Shu_Hua_project/data/October2021ndvi/ndvi_0.01_deg_central_CA_2Days_avg_ndvi_LT_02_in_fallowed_locations_V3.nc')
-#ndvi_mean2_02_04.to_netcdf('/home/mkibria/research_folder/codes/Shu_Hua_project/data/October2021ndvi/ndvi_0.01_deg_central_CA_2Days_avg_ndvi_02_04_in_fallowed_locations_V3.nc')
-#ndvi_mean2_04.to_netcdf('/home/mkibria/research_folder/codes/Shu_Hua_project/data/October2021ndvi/ndvi_0.01_deg_central_CA_2Days_avg_ndvi_GT_04_in_fallowed_locations_V3.nc')
+#ndvi_mean2_lt02.to_netcdf('/home/mkibria/research_folder/Shu_Hua_project/data/October2021ndvi/ndvi_0.01_deg_central_CA_2Days_avg_ndvi_LT_02_in_fallowed_locations_V3.nc')
+#ndvi_mean2_02_04.to_netcdf('/home/mkibria/research_folder/Shu_Hua_project/data/October2021ndvi/ndvi_0.01_deg_central_CA_2Days_avg_ndvi_02_04_in_fallowed_locations_V3.nc')
+#ndvi_mean2_04.to_netcdf('/home/mkibria/research_folder/Shu_Hua_project/data/October2021ndvi/ndvi_0.01_deg_central_CA_2Days_avg_ndvi_GT_04_in_fallowed_locations_V3.nc')
 
 
-ndvi_mean1 = xr.open_dataset('/home/mkibria/research_folder/codes/Shu_Hua_project/data/October2021ndvi/ndvi_0.01_deg_central_CA_2Days_avg_ndvi_LT_02_in_fallowed_locations_V3.nc')
-ndvi_mean2 = xr.open_dataset('/home/mkibria/research_folder/codes/Shu_Hua_project/data/October2021ndvi/ndvi_0.01_deg_central_CA_2Days_avg_ndvi_02_04_in_fallowed_locations_V3.nc')
-ndvi_mean3 = xr.open_dataset('/home/mkibria/research_folder/codes/Shu_Hua_project/data/October2021ndvi/ndvi_0.01_deg_central_CA_2Days_avg_ndvi_GT_04_in_fallowed_locations_V3.nc')
+ndvi_mean1 = xr.open_dataset('/home/mkibria/research_folder/Shu_Hua_project/data/October2021ndvi/ndvi_0.01_deg_central_CA_2Days_avg_ndvi_LT_02_in_fallowed_locations_V3.nc')
+ndvi_mean2 = xr.open_dataset('/home/mkibria/research_folder/Shu_Hua_project/data/October2021ndvi/ndvi_0.01_deg_central_CA_2Days_avg_ndvi_02_04_in_fallowed_locations_V3.nc')
+ndvi_mean3 = xr.open_dataset('/home/mkibria/research_folder/Shu_Hua_project/data/October2021ndvi/ndvi_0.01_deg_central_CA_2Days_avg_ndvi_GT_04_in_fallowed_locations_V3.nc')
 
 
-fld_ndvi1 = xr.open_dataset('/home/mkibria/research_folder/codes/Shu_Hua_project/data/October2021ndvi/ndvi_0.01_deg_central_CA_2Days_avg_ndvi_LT_02_in_fallowed_locations.nc')
-fld_ndvi2 = xr.open_dataset('/home/mkibria/research_folder/codes/Shu_Hua_project/data/October2021ndvi/ndvi_0.01_deg_central_CA_2Days_avg_ndvi_02_04_in_fallowed_locations.nc')
-fld_ndvi3 = xr.open_dataset('/home/mkibria/research_folder/codes/Shu_Hua_project/data/October2021ndvi/ndvi_0.01_deg_central_CA_2Days_avg_ndvi_GT_04_in_fallowed_locations.nc')
+fld_ndvi1 = xr.open_dataset('/home/mkibria/research_folder/Shu_Hua_project/data/October2021ndvi/ndvi_0.01_deg_central_CA_2Days_avg_ndvi_LT_02_in_fallowed_locations.nc')
+fld_ndvi2 = xr.open_dataset('/home/mkibria/research_folder/Shu_Hua_project/data/October2021ndvi/ndvi_0.01_deg_central_CA_2Days_avg_ndvi_02_04_in_fallowed_locations.nc')
+fld_ndvi3 = xr.open_dataset('/home/mkibria/research_folder/Shu_Hua_project/data/October2021ndvi/ndvi_0.01_deg_central_CA_2Days_avg_ndvi_GT_04_in_fallowed_locations.nc')
 
 
 
@@ -250,9 +250,9 @@ fld_ndvi_ds = xr.Dataset({
 
 
 
-fld_ndvi_ds.to_netcdf('/home/mkibria/research_folder/codes/Shu_Hua_project/data/October2021ndvi/ndvi_0.01_deg_central_CA_2Days_avg_ndvi_in_fallowed_locations_final_version.nc')
+fld_ndvi_ds.to_netcdf('/home/mkibria/research_folder/Shu_Hua_project/data/October2021ndvi/ndvi_0.01_deg_central_CA_2Days_avg_ndvi_in_fallowed_locations_final_version.nc')
 
-dataf = xr.open_dataset('/home/mkibria/research_folder/codes/Shu_Hua_project/data/October2021ndvi/ndvi_0.01_deg_central_CA_2Days_avg_ndvi_in_fallowed_locations_final_version.nc')
+dataf = xr.open_dataset('/home/mkibria/research_folder/Shu_Hua_project/data/October2021ndvi/ndvi_0.01_deg_central_CA_2Days_avg_ndvi_in_fallowed_locations_final_version.nc')
 
 
  

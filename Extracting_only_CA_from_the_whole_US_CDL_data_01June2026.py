@@ -46,7 +46,7 @@ def modify(year):
 
  
 	# Save the Dataset to a NetCDF file
-	new_filename = '/home/mkibria/research_folder/codes/Shu_Hua_project/data/crop_data_30m_cdls_CA_2024.nc'
+	new_filename = '/home/mkibria/research_folder/Shu_Hua_project/data/crop_data_30m_cdls_CA_2024.nc'
 	ca_dat.to_netcdf(new_filename)
 
 	 

@@ -22,7 +22,7 @@ from matplotlib.colors import ListedColormap, BoundaryNorm
 
 
 # ── Settings ──────────────────────────────────────────────────────────────────
-DATA_FILE = '/home/mkibria/research_folder/codes/Shu_Hua_project/data/fallow_and_barren_land_30m_CA_2024.nc'
+DATA_FILE = '/home/mkibria/research_folder/Shu_Hua_project/data/fallow_and_barren_land_30m_CA_2024.nc'
 FILL      = 255     # outside CA
 BLOCK     = 32      # 32 x 32 pixels ~ 1 km block for the CA overview
 
@@ -95,13 +95,13 @@ def plot_land(da, box, name, color):
 
 # ── Fallow land ───────────────────────────────────────────────────────────────
 fig = plot_land(ds['fallow_land'], ZOOM_FALLOW, 'Fallow', 'saddlebrown')
-plt.savefig('/home/mkibria/research_folder/codes/Shu_Hua_project/figures/fallow_land_30m_CA_2024_with_zoom.png', bbox_inches='tight')
+plt.savefig('/home/mkibria/research_folder/Shu_Hua_project/figures/fallow_land_30m_CA_2024_with_zoom.png', bbox_inches='tight')
 plt.show()
 plt.close()
 
 # ── Barren land ───────────────────────────────────────────────────────────────
 fig = plot_land(ds['barren_land'], ZOOM_BARREN, 'Barren', 'darkorange')
-plt.savefig('/home/mkibria/research_folder/codes/Shu_Hua_project/figures/barren_land_30m_CA_2024_with_zoom.png', bbox_inches='tight')
+plt.savefig('/home/mkibria/research_folder/Shu_Hua_project/figures/barren_land_30m_CA_2024_with_zoom.png', bbox_inches='tight')
 plt.show()
 plt.close()
 

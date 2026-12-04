@@ -17,12 +17,12 @@ import xarray as xr
 import geopandas as gpd
 
 # ── PER-RUN SETTINGS (change these two per node) ──────────────────────────────
-NDVI_FILE = '/home/mkibria/research_folder/codes/Shu_Hua_project/data/ndvi_30m_central_CA_4Days_mean_2024.nc'                
+NDVI_FILE = '/home/mkibria/research_folder/Shu_Hua_project/data/ndvi_30m_central_CA_4Days_mean_2024.nc'                
 OUT_LABEL = '8DW_4D'     # e.g. '16DW_2D', '8DW_4D', '8DW_3D'
  
  
 # ── Fixed paths / constants ───────────────────────────────────────────────────
-basedir        = '/home/mkibria/research_folder/codes/Shu_Hua_project/data'
+basedir        = '/home/mkibria/research_folder/Shu_Hua_project/data'
 CDL_FILE       = f'{basedir}/crop_data_30m_cdls_CA_2024.nc'
 FALLOW_CLASS   = 61
 TARGET_RES     = 0.01                      # degrees
